@@ -2,6 +2,7 @@ Mancato uso dei dispositivi di illuminazione o segnalazione visiva-1-1
 Uso improprio dei fari-1-1
 Trasporto di cose con eccedenza di carico-1-4
 Trasporto irregolare di persone, animali o oggetti-1-1
+Mancanza di ampia libertà di movimento nelle manovre di guida-1-1
 Trasporto di persone in soprannumero o di oggetti irregolari su veicoli a due ruote-1-1
 Violazione dei tempi di guida e riposo per autisti di camion e autobus-1-10
 Mancato rispetto della segnaletica stradale-2-2
@@ -10,20 +11,32 @@ Inversione di marcia o svolta senza osservare le prescrizioni-2-2
 Sosta nelle corsie riservate agli autobus o ai veicoli su rotaia-2-2
 Sosta negli spazi riservati alla fermata di autobus o taxi-2-2
 Mancata liberazione della carreggiata da ingombri del proprio veicolo-2-2
-Mancata segnalazione del veicolo fermo con triangolo o giubbotto rifrangente-2-2
+Mancata segnalazione del veicolo fermo con il triangolo-2-2
+Mancato uso dei dispositivi rifrangenti individuali-2-2
 Traino di veicoli in avaria senza adeguata segnalazione-2-2
 Trasporto di materie pericolose senza documenti o istruzioni di sicurezza-2-2
 Trasporto di persone in soprannumero sulle autovetture-2-2
 Traino di veicoli non rimorchi sulle autostrade-2-2
 Sosta o attività di soccorso abusiva in autostrada-2-2
-Comportamento scorretto in autostrada (immissione, uscita, cambio corsia, affiancamento)-2-2
+Immissione in autostrada senza servirsi della corsia di accelerazione-2-2
+Uscita dall’autostrada senza servirsi della corsia di decelerazione-2-2
+Cambio di corsia in autostrada senza preventiva segnalazione-2-2
+Mancato agevolare il transito dei mezzi di soccorso in caso di coda in autostrada-2-2
+Veicolo lasciato in sosta di notte in autostrada senza luci di posizione e di emergenza-2-2
+Marcia affiancata ad altro veicolo in autostrada-2-2
+Mancato rispetto dell’incolonnamento al casello per il pedaggio-2-2
 Ostacolo ai mezzi di polizia, antincendio e ambulanze-2-2
-Mancato rispetto degli obblighi in caso di incidente con soli danni a cose-2-2
+Mancata fornitura delle generalità dopo un incidente con soli danni a cose-2-2
+Intralcio alla circolazione dopo un incidente con soli danni a cose-2-2
+Mancata salvaguardia dei luoghi e delle tracce dopo un incidente-2-2
+Mancato rispetto delle interruzioni di guida per camion e autobus-2-2
+Superamento del limite giornaliero di guida oltre il 10% per camion e autobus-2-2
 Superamento dei limiti di velocità-3-10
 Mancato rispetto della distanza di sicurezza-3-8
 Sorpasso irregolare o pericoloso-3-10
 Uso dei fari abbaglianti in condizioni vietate-3-3
-Sistemazione irregolare del carico o carichi sporgenti senza cautele-3-3
+Sistemazione irregolare del carico sul veicolo-3-3
+Mancata segnalazione di carichi sporgenti-3-3
 Autocarri con carichi in eccedenza di altezza su strade strette o sottopassi-3-3
 Uso del contrassegno invalidi violando le condizioni dell’autorizzazione-3-3
 Mancato rispetto degli obblighi verso funzionari e agenti-3-3
@@ -41,10 +54,16 @@ Velocità non commisurata alle condizioni della circolazione-5-5
 Violazione degli obblighi di precedenza-5-5
 Comportamento irregolare nei passaggi ingombrati e su strade di montagna-5-8
 Guida senza casco, con casco irregolare o non allacciato-5-5
-Mancato allacciamento delle cinture o mancato uso del seggiolino-5-5
+Trasporto di un passeggero in moto senza casco o con casco non allacciato-5-5
+Mancato allacciamento della cintura di sicurezza del conducente-5-5
+Trasporto di un minore senza cintura, seggiolino o sistema di ritenuta-5-5
 Alterazione del corretto uso delle cinture di sicurezza-5-5
 Uso di smartphone o cuffie durante la guida-5-10
-Guida con tasso alcolemico oltre zero per neopatentati, under 21 e professionisti-5-5
+Tasso alcolemico oltre zero per conducenti sotto i 21 anni-5-5
+Tasso alcolemico oltre zero per neopatentati-5-5
+Tasso alcolemico oltre zero per autisti professionali di persone o cose-5-5
+Tasso alcolemico oltre zero alla guida di veicoli sopra 3,5 t o autobus-5-5
+Mancato rispetto del riposo giornaliero minimo per camion e autobus-5-5
 Mancata osservanza dello stop-6-6
 Passaggio con semaforo rosso o contro l’agente del traffico-6-6
 Violazione degli obblighi ai passaggi a livello-6-6
@@ -54,11 +73,20 @@ Mancato uso di lenti o apparecchi prescritti alla guida-8-8
 Mancata precedenza ai pedoni-8-8
 Mancato attraversamento consentito a invalidi, bambini e anziani-8-8
 Sorpasso pericoloso di veicoli pesanti o fermi ai semafori e passaggi a livello-10-10
-Trasporto di materie pericolose senza autorizzazione o in violazione delle prescrizioni-10-10
-Inversione di marcia o contromano in autostrada-10-10
+Trasporto di materie pericolose senza autorizzazione o contro le prescrizioni-10-10
+Trasporto di materie pericolose senza i requisiti tecnici e di equipaggiamento-10-10
+Inversione di marcia in autostrada-10-10
+Marcia in contromano in autostrada-10-10
 Retromarcia in autostrada-10-10
-Circolazione sulle corsie di emergenza o di immissione in autostrada-10-10
-Veicolo privo di cronotachigrafo o limitatore di velocità-10-10
+Circolazione sulla corsia di emergenza in autostrada fuori dai casi previsti-10-10
+Circolazione sulle corsie di immissione e uscita in autostrada fuori dai casi previsti-10-10
+Veicolo privo di cronotachigrafo-10-10
+Veicolo privo di limitatore di velocità-10-10
 Guida in stato di ebbrezza-10-10
+Tasso alcolemico tra 0,5 e 0,8 g/l-10-10
+Tasso alcolemico tra 0,8 e 1,5 g/l-10-10
+Tasso alcolemico oltre 1,5 g/l-10-10
+Rifiuto di sottoporsi all’accertamento del tasso alcolemico-10-10
 Guida in stato di alterazione per uso di stupefacenti-10-10
+Rifiuto di sottoporsi agli accertamenti per sostanze stupefacenti-10-10
 Forzare un posto di blocco-10-10
