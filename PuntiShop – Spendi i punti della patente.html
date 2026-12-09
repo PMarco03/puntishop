@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>PuntiShop – Spendi i punti della patente</title>
+<meta name="claude:search" content="Finto ecommerce mobile con stile Microsoft Fluent 2 in tema chiaro, blu brand. L’utente ha 30 punti patente da spendere “acquistando” infrazioni in una griglia bento; con uno slider regola la gravità e quindi il costo. Le infrazioni vengono da infrazioni.txt (formato Infrazione-puntida-puntia).">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f5f5f5;--card:#fff;--card2:#ebf3fc;--stroke:#e0e0e0;--tx:#242424;--tx2:#616161;--brand:#0f6cbd;--brandh:#115ea3;--brandp:#0f548c;--onbrand:#fff;--fg:#0f6cbd;--ok:#107c10;--bad:#c50f1f;--rail:#d1d1d1;
+--sh:0 0 2px #0000001f,0 2px 4px #00000024;--sh2:0 0 8px #00000024,0 32px 64px #00000047;
+color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px);background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 14px/20px "Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,Roboto,sans-serif;max-width:560px;margin-inline:auto;padding:0 12px 110px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;display:flex;align-items:center;gap:8px;padding:10px 0;background:var(--bg)}
+.logo{display:flex;align-items:center;gap:8px;font-weight:600;font-size:18px;line-height:24px;flex:1}
+.mark{width:28px;height:28px;border-radius:6px;background:var(--brand);color:var(--onbrand);display:grid;place-items:center;font-size:14px;font-weight:700}
+.btn{font-weight:600;font-size:14px;line-height:20px;font-family:inherit;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:32px;padding:5px 12px;border-radius:4px;border:1px solid var(--stroke);background:var(--card);color:var(--tx);cursor:pointer}
+.btn:hover{background:var(--bg)}
+.btn.pri{background:var(--brand);border-color:transparent;color:var(--onbrand)}
+.btn.pri:hover{background:var(--brandh)}.btn.pri:active{background:var(--brandp)}
+.btn.sub{border-color:transparent;background:transparent}
+.btn.sub:hover{background:var(--stroke)}
+.btn:disabled{opacity:.45;pointer-events:none}
+.btn:focus-visible,input:focus-visible{outline:2px solid var(--tx);outline-offset:2px}
+.ico{width:20px;height:20px;fill:currentColor;flex:none}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tile{background:var(--card);border:1px solid var(--stroke);border-radius:8px;padding:16px;box-shadow:var(--sh);min-width:0}
+.wide{grid-column:span 2}
+.hero{display:flex;flex-direction:column;gap:6px}
+.eyebrow{color:var(--tx2);font-size:12px;line-height:16px}
+.big{display:flex;align-items:baseline;gap:6px}.big b{font-size:44px;line-height:52px;font-weight:600;color:var(--fg)}.big span{color:var(--tx2);font-size:16px}
+.pb{height:4px;border-radius:2px;background:var(--rail);overflow:hidden}.pb i{display:block;height:100%;background:var(--brand);border-radius:2px;transition:width .3s}
+.hero p{margin:4px 0 0;color:var(--tx2)}
+.stat{display:flex;flex-direction:column;gap:2px}
+.stat b{font-size:28px;line-height:36px;font-weight:600}.stat span{color:var(--tx2);font-size:12px;line-height:16px}
+.badge{align-self:flex-start;display:inline-block;background:var(--card2);color:var(--fg);border:1px solid var(--stroke);border-radius:4px;padding:0 6px;font-size:12px;line-height:20px;font-weight:600}
+.card{display:flex;flex-direction:column;gap:8px}
+.card.alt{background:var(--card2)}
+.card h3{margin:0;font-size:16px;line-height:22px;font-weight:600}
+.price{display:flex;align-items:baseline;gap:4px}.price b{font-size:28px;line-height:36px;font-weight:600;color:var(--fg)}.price span{color:var(--tx2)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:4px;border-radius:2px;margin:10px 0 4px;outline:0;background:linear-gradient(to right,var(--brand) var(--f,0%),var(--rail) var(--f,0%))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:var(--card);border:2px solid var(--brand);box-shadow:var(--sh)}
+input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--card);border:2px solid var(--brand)}
+.lab{display:flex;justify-content:space-between;color:var(--tx2);font-size:12px;line-height:16px}
+.fixed{color:var(--tx2);font-size:12px;margin:10px 0 4px}
+.card .btn{margin-top:auto}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));background:var(--card);border-top:1px solid var(--stroke);box-shadow:0 -2px 8px #0000001a;z-index:5}
+.bar .btn{display:flex;width:100%;max-width:536px;margin:auto;justify-content:space-between;min-height:44px;padding:8px 16px;font-size:15px}
+.ov{position:fixed;inset:0;background:#00000066;z-index:20;display:none;align-items:flex-end}
+.ov.on{display:flex}
+.sheet{background:var(--card);border-radius:12px 12px 0 0;width:100%;max-width:560px;margin:auto;max-height:82%;overflow:auto;padding:20px 16px calc(20px + env(safe-area-inset-bottom,0px));box-shadow:var(--sh2);border:1px solid var(--stroke)}
+.sheet h2{margin:0 0 8px;font-size:20px;line-height:28px;font-weight:600}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--stroke)}
+.row small{color:var(--tx2);display:block;font-size:12px}
+.sum{display:flex;justify-content:space-between;margin:12px 0 0}
+.sum b{font-size:16px}.over{color:var(--bad)}.good{color:var(--ok)}
+.sheet .btn.pri{width:100%;margin-top:16px;min-height:40px}.sheet .btn:not(.pri){width:100%;margin-top:8px;min-height:40px}
+.toast{position:fixed;left:50%;top:calc(12px + env(safe-area-inset-top,0px));transform:translateX(-50%);background:var(--card);color:var(--tx);border:1px solid var(--stroke);box-shadow:var(--sh2);padding:12px 16px;border-radius:4px;border-left:4px solid var(--brand);z-index:30;display:none;max-width:92%}
+.empty{color:var(--tx2);text-align:center;padding:24px 0}
+.src{color:var(--tx2);font-size:12px;text-align:center;margin-top:12px}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo"><span class="mark">P</span>PuntiShop</div>
+</header>
+
+<main class="grid" id="grid"></main>
+<div class="src" id="src"></div>
+
+<div class="bar"><button class="btn pri" id="open"><span id="cnt">Carrello (0)</span><span id="tot">−0 pt</span></button></div>
+
+<div class="ov" id="ov"><div class="sheet" id="sheet"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const TOTAL = 30;
+let items = [], vals = [], cart = [];
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const spent = () => cart.reduce((a, c) => a + c.pts, 0);
+
+// Formato riga: Infrazione-puntida-puntia (il nome può contenere trattini)
+function parse(text){
+  const out = [];
+  text.split(/\r?\n/).forEach(l => {
+    const m = l.trim().match(/^(.*?)\s*-\s*(\d+)\s*-\s*(\d+)$/);
+    if(!m) return;
+    const a = +m[2], b = +m[3];
+    out.push({name: m[1], lo: Math.min(a,b), hi: Math.max(a,b)});
+  });
+  return out;
+}
+
+function setItems(list, label){
+  items = list; vals = list.map(i => i.lo); cart = [];
+  $("src").textContent = label + " · " + list.length + " infrazioni";
+  render(); bar();
+}
+
+const pct = i => items[i].hi > items[i].lo ? (vals[i] - items[i].lo) / (items[i].hi - items[i].lo) * 100 : 0;
+
+function render(){
+  const s = spent(), left = TOTAL - s;
+  let h = `<section class="tile wide hero">
+    <div class="eyebrow">Punti disponibili</div>
+    <div class="big"><b>${left}</b><span>/ ${TOTAL}</span></div>
+    <div class="pb"><i style="width:${left/TOTAL*100}%"></i></div>
+    <p>Scegli le infrazioni e decidi quanto esagerare: più grave, più punti.</p></section>
+    <section class="tile stat"><b>${s}</b><span>punti spesi</span></section>
+    <section class="tile stat"><b>${cart.length}</b><span>nel carrello</span></section>`;
+  items.forEach((it, i) => {
+    const wide = i % 5 === 0 ? " wide" : "", alt = i % 3 === 1 ? " alt" : "";
+    const range = it.lo === it.hi ? it.lo + " pt" : it.lo + "–" + it.hi + " pt";
+    const ctl = it.lo < it.hi
+      ? `<input type="range" min="${it.lo}" max="${it.hi}" step="1" value="${vals[i]}" data-r="${i}" style="--f:${pct(i)}%" aria-label="Gravità">
+         <div class="lab"><span>Lieve</span><span>Grave</span></div>`
+      : `<div class="fixed">Punteggio fisso</div>`;
+    h += `<article class="tile card${wide}${alt}">
+      <span class="badge">${range}</span>
+      <h3>${esc(it.name)}</h3>
+      <div class="price"><b id="p${i}">${vals[i]}</b><span>punti</span></div>
+      ${ctl}
+      <button class="btn pri" data-a="${i}">Aggiungi al carrello</button></article>`;
+  });
+  $("grid").innerHTML = h;
+}
+
+function bar(){
+  $("cnt").textContent = "Carrello (" + cart.length + ")";
+  $("tot").textContent = "−" + spent() + " pt";
+}
+
+function toast(t){
+  const e = $("toast"); e.textContent = t; e.style.display = "block";
+  clearTimeout(toast.t); toast.t = setTimeout(() => e.style.display = "none", 2200);
+}
+
+function sheet(){
+  const s = spent(), left = TOTAL - s;
+  let h = `<h2>Carrello</h2>`;
+  if(!cart.length) h += `<div class="empty">Nessuna infrazione nel carrello.</div>`;
+  cart.forEach((c, i) => h += `<div class="row"><div>${esc(c.name)}<small>−${c.pts} punti</small></div><button class="btn sub" data-d="${i}" aria-label="Rimuovi">Rimuovi</button></div>`);
+  h += `<div class="sum"><span>Totale</span><b>−${s} pt</b></div>
+        <div class="sum"><span>Punti rimasti</span><b class="${left<0?"over":"good"}">${left}</b></div>
+        <button class="btn pri" id="pay" ${cart.length?"":"disabled"}>Paga con i punti</button>
+        <button class="btn" id="close">Continua lo shopping</button>`;
+  $("sheet").innerHTML = h;
+}
+
+$("grid").addEventListener("input", e => {
+  const i = e.target.dataset.r;
+  if(i === undefined) return;
+  vals[i] = +e.target.value; $("p"+i).textContent = vals[i];
+  e.target.style.setProperty("--f", pct(i) + "%");
+});
+$("grid").addEventListener("click", e => {
+  const b = e.target.closest("[data-a]");
+  if(!b) return;
+  const i = +b.dataset.a, p = vals[i];
+  if(spent() + p > TOTAL){ toast("Punti insufficienti: te ne restano " + (TOTAL - spent())); return; }
+  cart.push({name: items[i].name, pts: p});
+  bar(); updateTop(); toast("Aggiunto: " + items[i].name + " (−" + p + ")");
+});
+function updateTop(){
+  const g = $("grid"), s = spent(), left = TOTAL - s;
+  g.querySelector(".big b").textContent = left;
+  g.querySelector(".pb i").style.width = (left/TOTAL*100) + "%";
+  const st = g.querySelectorAll(".stat b");
+  st[0].textContent = s; st[1].textContent = cart.length;
+}
+$("open").onclick = () => { sheet(); $("ov").classList.add("on"); };
+$("ov").addEventListener("click", e => {
+  if(e.target === $("ov") || e.target.id === "close") $("ov").classList.remove("on");
+  const d = e.target.closest("[data-d]");
+  if(d){ cart.splice(+d.dataset.d, 1); sheet(); bar(); updateTop(); }
+  if(e.target.id === "pay"){
+    const left = TOTAL - spent();
+    $("sheet").innerHTML = `<h2>Acquisto completato</h2>
+      <p>Hai speso ${spent()} punti in ${cart.length} infrazioni.<br>La tua patente ora ha <b class="${left>0?"good":"over"}">${left}</b> punti.</p>
+      <button class="btn pri" id="again">Ricomincia</button>`;
+  }
+  if(e.target.id === "again"){ $("ov").classList.remove("on"); setItems(items, $("src").textContent.split(" · ")[0]); }
+});
+
+(async function init(){
+  try{
+    const r = await fetch("./infrazioni.txt", {cache: "no-store"});
+    if(!r.ok) throw 0;
+    const l = parse(await r.text());
+    if(!l.length) throw 0;
+    setItems(l, "infrazioni.txt");
+  }catch(err){
+    $("grid").innerHTML = '<section class="tile wide empty">Impossibile leggere ./infrazioni.txt</section>';
+    $("src").textContent = "";
+  }
+})();
+</script>
+</body>
+</html>
